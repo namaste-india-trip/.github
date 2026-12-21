@@ -25,27 +25,34 @@
 
 ## 🛕 Pilgrimage yatras
 
-| Package | Duration | Starting price |
+| Package | Duration | From |
 |---|:---:|:---:|
 | **[Char Dham Yatra by Helicopter](https://www.namasteindiatrip.com/package/chardham-yatra-by-helicopter)** | 6 Days / 5 Nights | ₹2,30,000 |
 | **[Do Dham Yatra by Helicopter](https://www.namasteindiatrip.com/package/do-dham-yatra-by-helicopter)** | 1 Day | ₹1,35,000 |
 | **[Char Dham Yatra from Haridwar](https://www.namasteindiatrip.com/package/chardham-yatra-haridwar)** | 10 Days / 9 Nights | ₹43,900 |
-| **[Char Dham Yatra from Delhi](https://www.namasteindiatrip.com/package/chardham-yatra-from-delhi)** | 12 Days / 11 Nights | ₹43,900 |
 | **[Amarnath Yatra by Helicopter](https://www.namasteindiatrip.com/package/amarnath-yatra-helicopter)** | 3 Days / 2 Nights | ₹29,500 |
 | **[Adi Kailash & Om Parvat Yatra](https://www.namasteindiatrip.com/package/adi-kailash-yatra)** | 8 Days / 7 Nights | ₹27,950 |
 | **[12 Jyotirlinga Tour](https://www.namasteindiatrip.com/package/12-jyotirlinga-tour-package)** | 24 Days / 23 Nights | ₹1,10,000 |
-| **[Kainchi Dham Tour](https://www.namasteindiatrip.com/package/kainchi-dham-tour-package)** | 3 Days / 2 Nights | ₹12,383 |
+| **[Haridwar Kumbh Mela 2027 · Shahi Snan](https://www.namasteindiatrip.com/package/haridwar-kumbh-mela-4-days-package)** | 4 Days / 3 Nights | ₹40,220 |
+| **[Haridwar Kumbh Mela 2027](https://www.namasteindiatrip.com/package/haridwar-kumbh-mela-2-days-package)** | 2 Days / 1 Night | ₹33,515 |
 
-## 🕉️ Haridwar Kumbh Mela 2027
+## ✈️ International tours
 
-| Package | Duration | Starting price |
+| Package | Duration | From |
 |---|:---:|:---:|
-| **[Kumbh Mela Shahi Snan Package](https://www.namasteindiatrip.com/package/haridwar-kumbh-mela-4-days-package)** | 4 Days / 3 Nights | ₹40,220 |
-| **[Kumbh Mela Package](https://www.namasteindiatrip.com/package/haridwar-kumbh-mela-2-days-package)** | 2 Days / 1 Night | ₹33,515 |
+| **[🇱🇰 Sri Lanka Ramayana Tour](https://www.namasteindiatrip.com/package/sri-lanka-ramayana-tour)** | 8 Days / 7 Nights | ₹34,900 |
+| **[🇱🇰 Sri Lanka Group Tour](https://www.namasteindiatrip.com/package/sri-lanka-group-tour-packages)** | 8 Days / 7 Nights | ₹15,200 |
+| **[🇦🇪 Dubai & Abu Dhabi](https://www.namasteindiatrip.com/package/dubai-abu-dhabi-tour)** | 7 Days / 6 Nights | ₹54,000 |
+| **[🇦🇪 Dubai Budget Tour](https://www.namasteindiatrip.com/package/cheap-dubai-tour)** | 5 Days / 4 Nights | ₹36,000 |
+| **[🇲🇻 Best of Maldives](https://www.namasteindiatrip.com/package/best-of-maldives-tour)** | 5 Days / 4 Nights | ₹80,000 |
+| **[🇧🇹 Nepal · Bhutan · Tibet](https://www.namasteindiatrip.com/package/nepal-bhutan-tibet-tour)** | 16 Days / 15 Nights | ₹2,76,160 |
+| **[🇳🇵 Nepal Tour](https://www.namasteindiatrip.com/package/5-days-nepal-tour-package)** | 5 Days / 4 Nights | ₹18,000 |
+| **[🇹🇭 Thailand: Krabi](https://www.namasteindiatrip.com/package/krabi-tour)** | 5 Days / 4 Nights | ₹14,200 |
+| **[🇸🇬 Singapore · Thailand · Malaysia · Hong Kong](https://www.namasteindiatrip.com/package/singapore-thailand-malaysia-hong-kong-tour)** | 13 Days / 12 Nights | ₹1,06,500 |
 
-## 🌴 Holidays across India
+## 🇮🇳 India holidays
 
-| Package | Duration | Starting price |
+| Package | Duration | From |
 |---|:---:|:---:|
 | **[Golden Triangle · Delhi, Agra, Jaipur](https://www.namasteindiatrip.com/package/golden-triangle-tour)** | 6 Days / 5 Nights | ₹25,154 |
 | **[Royal Rajasthan Tour](https://www.namasteindiatrip.com/package/royal-rajasthan-tour)** | 10 Days / 9 Nights | ₹78,000 |
@@ -53,6 +60,14 @@
 | **[Shimla · Manali · Dharamshala](https://www.namasteindiatrip.com/package/shimla-manali-rohtang-pass-dharamshala-tour)** | 9 Days / 8 Nights | ₹35,730 |
 | **[Kerala: Cochin · Munnar · Alleppey](https://www.namasteindiatrip.com/package/cochin-munnar-alleppey-tour)** | 5 Days / 4 Nights | ₹14,813 |
 | **[Andaman Beach Tour](https://www.namasteindiatrip.com/package/andaman-beach-tour)** | 4 Days / 3 Nights | ₹11,450 |
+
+## 🎒 Holidays by type
+
+| 💑 Honeymoon | 👨‍👩‍👧 Family | 🧗 Adventure |
+|---|---|---|
+| [Maldives honeymoon](https://www.namasteindiatrip.com/package/maldives-honeymoon-tour) · ₹80,000 | [Maldives family](https://www.namasteindiatrip.com/package/maldives-family-tour) · ₹60,000 | [Scuba diving, Andaman](https://www.namasteindiatrip.com/package/scuba-diving-andaman) · ₹12,540 |
+| [Dubai honeymoon](https://www.namasteindiatrip.com/package/dubai-honeymoon-tour) · ₹45,000 | [Agra · Mathura · Vrindavan](https://www.namasteindiatrip.com/package/2-days-delhi-agra-mathura-vrindavan-tour) · ₹8,576 | [Valley of Flowers trek](https://www.namasteindiatrip.com/package/valley-of-flowers-tour) · ₹19,490 |
+| [Sri Lanka honeymoon](https://www.namasteindiatrip.com/package/sri-lanka-honeymoon-tour) · ₹27,000 | [Kainchi Dham & Nainital](https://www.namasteindiatrip.com/package/kainchi-dham-tour-package) · ₹12,383 | [Rishikesh bungee jumping](https://www.namasteindiatrip.com/package/rishikesh-bungee-jumping-tour) · ₹6,530 |
 
 <p align="center"><sub>Prices are starting prices per person and change with season, hotel category and group size.</sub><br><a href="https://www.namasteindiatrip.com/"><b>See all tours →</b></a></p>
 
