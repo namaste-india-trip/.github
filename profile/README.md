@@ -1,19 +1,72 @@
 <div align="center">
 
-<img src="https://www.namasteindiatrip.com/web-app-manifest-512x512.png" width="110" alt="Namaste India Trip logo">
+<a href="https://www.namasteindiatrip.com/"><img src="https://www.namasteindiatrip.com/web-app-manifest-512x512.png" width="120" alt="Namaste India Trip logo"></a>
 
 # Namaste India Trip
 
-**India tours, pilgrimages and holidays, planned by people who live here. Since 2010.**
+**India tours, pilgrimages and holidays, planned by people who live here · Since 2010**
 
-[![Website](https://img.shields.io/badge/Website-namasteindiatrip.com-B83A00?style=for-the-badge)](https://www.namasteindiatrip.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+91%2097116%2016316-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919711616316)
+⭐ 4.6/5 rating &nbsp;·&nbsp; 🙏 80,000+ happy travellers &nbsp;·&nbsp; 🏛️ Ministry of Tourism registered &nbsp;·&nbsp; 🤝 IATO member
+
+<a href="https://wa.me/919711616316"><img src="https://img.shields.io/badge/WhatsApp-+91_97116_16316-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+<a href="tel:+919711616316"><img src="https://img.shields.io/badge/Call_24%2F7-+91_97116_16316-B83A00?style=for-the-badge" alt="Call"></a>
+<a href="https://www.namasteindiatrip.com/"><img src="https://img.shields.io/badge/Website-namasteindiatrip.com-7c2d12?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+
+<sub>📱 <a href="https://play.google.com/store/apps/details?id=global.tourism.namasteindiatrip">Android app</a> &nbsp;|&nbsp; <a href="https://www.instagram.com/namasteindiatrip_official/">Instagram</a> · <a href="https://www.facebook.com/NamasteIndiaTrips/">Facebook</a> · <a href="https://www.youtube.com/user/NamasteInidaTrip">YouTube</a> · <a href="https://x.com/NamasteIndiaHQ">X</a> · <a href="https://www.linkedin.com/company/namasteindiatrip">LinkedIn</a></sub>
 
 </div>
 
 ---
 
-## About us
+> [!TIP]
+> **🔔 Bookings open for 2027:** Char Dham Yatra 2027 and Haridwar Kumbh Mela 2027. Book early for peak dates. 👉 [Ask on WhatsApp](https://wa.me/919711616316)
+
+## 🛕 Pilgrimage yatras
+
+| Package | Duration | Starting price |
+|---|:---:|:---:|
+| **[Char Dham Yatra by Helicopter](https://www.namasteindiatrip.com/package/chardham-yatra-by-helicopter)** | 6 Days / 5 Nights | ₹2,30,000 |
+| **[Do Dham Yatra by Helicopter](https://www.namasteindiatrip.com/package/do-dham-yatra-by-helicopter)** | 1 Day | ₹1,35,000 |
+| **[Char Dham Yatra from Haridwar](https://www.namasteindiatrip.com/package/chardham-yatra-haridwar)** | 10 Days / 9 Nights | ₹43,900 |
+| **[Char Dham Yatra from Delhi](https://www.namasteindiatrip.com/package/chardham-yatra-from-delhi)** | 12 Days / 11 Nights | ₹43,900 |
+| **[Amarnath Yatra by Helicopter](https://www.namasteindiatrip.com/package/amarnath-yatra-helicopter)** | 3 Days / 2 Nights | ₹29,500 |
+| **[Adi Kailash & Om Parvat Yatra](https://www.namasteindiatrip.com/package/adi-kailash-yatra)** | 8 Days / 7 Nights | ₹27,950 |
+| **[12 Jyotirlinga Tour](https://www.namasteindiatrip.com/package/12-jyotirlinga-tour-package)** | 24 Days / 23 Nights | ₹1,10,000 |
+| **[Kainchi Dham Tour](https://www.namasteindiatrip.com/package/kainchi-dham-tour-package)** | 3 Days / 2 Nights | ₹12,383 |
+
+## 🕉️ Haridwar Kumbh Mela 2027
+
+| Package | Duration | Starting price |
+|---|:---:|:---:|
+| **[Kumbh Mela Shahi Snan Package](https://www.namasteindiatrip.com/package/haridwar-kumbh-mela-4-days-package)** | 4 Days / 3 Nights | ₹40,220 |
+| **[Kumbh Mela Package](https://www.namasteindiatrip.com/package/haridwar-kumbh-mela-2-days-package)** | 2 Days / 1 Night | ₹33,515 |
+
+## 🌴 Holidays across India
+
+| Package | Duration | Starting price |
+|---|:---:|:---:|
+| **[Golden Triangle · Delhi, Agra, Jaipur](https://www.namasteindiatrip.com/package/golden-triangle-tour)** | 6 Days / 5 Nights | ₹25,154 |
+| **[Royal Rajasthan Tour](https://www.namasteindiatrip.com/package/royal-rajasthan-tour)** | 10 Days / 9 Nights | ₹78,000 |
+| **[Unforgettable Kashmir](https://www.namasteindiatrip.com/package/unforgettable-kashmir-tour)** | 5 Days / 4 Nights | ₹15,570 |
+| **[Shimla · Manali · Dharamshala](https://www.namasteindiatrip.com/package/shimla-manali-rohtang-pass-dharamshala-tour)** | 9 Days / 8 Nights | ₹35,730 |
+| **[Kerala: Cochin · Munnar · Alleppey](https://www.namasteindiatrip.com/package/cochin-munnar-alleppey-tour)** | 5 Days / 4 Nights | ₹14,813 |
+| **[Andaman Beach Tour](https://www.namasteindiatrip.com/package/andaman-beach-tour)** | 4 Days / 3 Nights | ₹11,450 |
+
+<p align="center"><sub>Prices are starting prices per person and change with season, hotel category and group size.</sub><br><a href="https://www.namasteindiatrip.com/"><b>See all tours →</b></a></p>
+
+## 🌟 Trusted & reviewed
+
+| | |
+|---|---|
+| ⭐ Rating | 4.6/5 from 80,000+ travellers |
+| 🦉 TripAdvisor | [Read our TripAdvisor reviews](https://www.tripadvisor.in/Attraction_Review-g304551-d19786965-Reviews-Namaste_India_trip-New_Delhi_National_Capital_Territory_of_Delhi.html) |
+| ✅ Trustpilot | [Read our Trustpilot reviews](https://www.trustpilot.com/review/namasteindiatrip.com) |
+| 💬 Guest reviews | [Traveller testimonials](https://www.namasteindiatrip.com/testimonial) |
+| 🏆 Awards | [Awards & recognition](https://www.namasteindiatrip.com/awards-recognition) |
+| 🏛️ Registered with | Ministry of Tourism, Govt. of India · Uttarakhand Tourism · UP Tourism · Gujarat Tourism |
+| 🤝 Member of | IATO (Indian Association of Tour Operators) |
+
+## 🙏 About us
 
 Namaste India Trip Pvt. Ltd. is a New Delhi tour operator, founded by **Harsh Vardhan**. We have been running trips since 2010 and became a private limited company in 2014. We plan private tours across India and nearby countries for families, groups, senior citizens, NRIs and international travellers.
 
@@ -23,7 +76,7 @@ Namaste India Trip Pvt. Ltd. is a New Delhi tour operator, founded by **Harsh Va
 
 Every registration has a link to the official listing on our [Company facts](https://www.namasteindiatrip.com/about-us#company-facts) page, so you can check it yourself.
 
-## Where we take you
+## 🗺️ More places we cover
 
 | Pilgrimage | Holidays | Adventure and more |
 | --- | --- | --- |
@@ -36,30 +89,18 @@ Every registration has a link to the official listing on our [Company facts](htt
 
 Also abroad: [Sri Lanka](https://www.namasteindiatrip.com/international/srilanka-tour-packages), [Dubai](https://www.namasteindiatrip.com/international/dubai-tour-packages), [Singapore](https://www.namasteindiatrip.com/international/singapore-tour-packages) and [Maldives](https://www.namasteindiatrip.com/international/holidays-in-maldives). See [all India tours](https://www.namasteindiatrip.com/india/india-tour-packages).
 
-## What we build
+## 💻 What we build
 
 - **[namasteindiatrip.com](https://www.namasteindiatrip.com)**: tour packages with live prices, day-by-day itineraries, hotels, cabs and travel guides.
 - **Namaste India Trip app for ChatGPT**: an MCP server that lets ChatGPT search our tours, show live prices and itineraries, compare packages and send an enquiry to our team, only after the traveller agrees.
 - **[Flights and hotels search](https://flights.namasteindiatrip.com)** for our travellers.
 
-## Talk to us
+## 📞 Talk to us
 
 | | |
-| --- | --- |
-| Phone / WhatsApp | [+91 97116 16316](https://wa.me/919711616316) |
-| Email | [info@namasteindiatrip.com](mailto:info@namasteindiatrip.com) |
-| Head office | WZ-25A, Nangli Jalib, B1, Janakpuri, New Delhi 110058 |
-| Contact page | [namasteindiatrip.com/contact-us](https://www.namasteindiatrip.com/contact-us) |
-
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/namasteindiatrip_official/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/NamasteIndiaTrips/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/user/NamasteInidaTrip)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/NamasteIndiaHQ)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/namasteindiatrip)
-[![Tripadvisor](https://img.shields.io/badge/Tripadvisor-34E0A1?style=flat-square&logo=tripadvisor&logoColor=black)](https://www.tripadvisor.in/Attraction_Review-g304551-d19786965-Reviews-Namaste_India_trip-New_Delhi_National_Capital_Territory_of_Delhi.html)
-
-<sub>[Privacy policy](https://www.namasteindiatrip.com/privacy-policy) · [Terms and conditions](https://www.namasteindiatrip.com/terms-and-conditions)</sub>
-
-</div>
+|---|---|
+| 📞 Phone (24/7) | [+91 97116 16316](tel:+919711616316) |
+| 💬 WhatsApp | [wa.me/919711616316](https://wa.me/919711616316) |
+| ✉️ Email | [info@namasteindiatrip.com](mailto:info@namasteindiatrip.com) |
+| 🏢 Head office | WZ-25A, Nangli Jalib, B1, Janakpuri, New Delhi 110058 |
+| 🔗 Contact page | [namasteindiatrip.com/contact-us](https://www.namasteindiatrip.com/contact-us) |
