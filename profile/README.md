@@ -1,18 +1,20 @@
 <div align="center">
 
-<a href="https://www.namasteindiatrip.com/"><img src="https://www.namasteindiatrip.com/web-app-manifest-512x512.png" width="120" alt="Namaste India Trip logo"></a>
+<a href="https://www.namasteindiatrip.com/"><img src="https://www.namasteindiatrip.com/web-app-manifest-512x512.png" width="96" alt="Namaste India Trip logo"></a>
 
 # Namaste India Trip
 
-**India tours, pilgrimages and holidays, planned by people who live here · Since 2010**
+*India tours, pilgrimages and holidays, planned by people who live here.*
 
-⭐ 4.6/5 rating &nbsp;·&nbsp; 🙏 80,000+ happy travellers &nbsp;·&nbsp; 🏛️ Ministry of Tourism registered &nbsp;·&nbsp; 🤝 IATO member
+| ⭐ **4.6 / 5** | 🙏 **80,000+** | 🗓️ **Since 2010** | 🏛️ **Govt. of India** |
+|:---:|:---:|:---:|:---:|
+| <sub>Traveller rating</sub> | <sub>Happy travellers</sub> | <sub>Delhi tour operator</sub> | <sub>Ministry of Tourism · IATO</sub> |
 
-<a href="https://wa.me/919711616316"><img src="https://img.shields.io/badge/WhatsApp-+91_97116_16316-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-<a href="tel:+919711616316"><img src="https://img.shields.io/badge/Call_24%2F7-+91_97116_16316-B83A00?style=for-the-badge" alt="Call"></a>
-<a href="https://www.namasteindiatrip.com/"><img src="https://img.shields.io/badge/Website-namasteindiatrip.com-7c2d12?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://wa.me/919711616316"><img src="https://img.shields.io/badge/WhatsApp_us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp us"></a>&nbsp;
+<a href="tel:+919711616316"><img src="https://img.shields.io/badge/Call_+91_97116_16316-E8590C?style=for-the-badge&logo=phone&logoColor=white" alt="Call +91 97116 16316"></a>&nbsp;
+<a href="https://www.namasteindiatrip.com/"><img src="https://img.shields.io/badge/Visit_website-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit website"></a>
 
-<sub>📱 <a href="https://play.google.com/store/apps/details?id=global.tourism.namasteindiatrip">Android app</a> &nbsp;|&nbsp; <a href="https://www.instagram.com/namasteindiatrip_official/">Instagram</a> · <a href="https://www.facebook.com/NamasteIndiaTrips/">Facebook</a> · <a href="https://www.youtube.com/user/NamasteInidaTrip">YouTube</a> · <a href="https://x.com/NamasteIndiaHQ">X</a> · <a href="https://www.linkedin.com/company/namasteindiatrip">LinkedIn</a></sub>
+<sub><a href="https://play.google.com/store/apps/details?id=global.tourism.namasteindiatrip">Android app</a> &nbsp;•&nbsp; <a href="https://www.instagram.com/namasteindiatrip_official/">Instagram</a> &nbsp;•&nbsp; <a href="https://www.facebook.com/NamasteIndiaTrips/">Facebook</a> &nbsp;•&nbsp; <a href="https://www.youtube.com/user/NamasteInidaTrip">YouTube</a> &nbsp;•&nbsp; <a href="https://x.com/NamasteIndiaHQ">X</a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/company/namasteindiatrip">LinkedIn</a></sub>
 
 </div>
 
