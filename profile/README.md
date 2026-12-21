@@ -1,18 +1,28 @@
 <div align="center">
 
-<a href="https://www.namasteindiatrip.com/"><img src="https://www.namasteindiatrip.com/web-app-manifest-512x512.png" width="96" alt="Namaste India Trip logo"></a>
+<a href="https://www.namasteindiatrip.com/"><img src="https://github.com/namaste-india-trip.png" width="140" alt="Namaste India Trip logo"></a>
 
 # Namaste India Trip
 
-*India tours, pilgrimages and holidays, planned by people who live here.*
+### India tours, pilgrimages and international holidays
+<sub>Planned by people who live here · Private tours for families, groups, senior citizens and NRIs</sub>
 
-| ⭐ **4.6 / 5** | 🙏 **80,000+** | 🗓️ **Since 2010** | 🏛️ **Govt. of India** |
-|:---:|:---:|:---:|:---:|
-| <sub>Traveller rating</sub> | <sub>Happy travellers</sub> | <sub>Delhi tour operator</sub> | <sub>Ministry of Tourism · IATO</sub> |
+<br>
+
+<table>
+<tr>
+<td align="center" width="140">⭐<br><b>4.6 / 5</b><br><sub>Traveller rating</sub></td>
+<td align="center" width="140">🙏<br><b>80,000+</b><br><sub>Happy travellers</sub></td>
+<td align="center" width="140">🗓️<br><b>Since 2010</b><br><sub>Delhi tour operator</sub></td>
+<td align="center" width="140">🏛️<br><b>Govt. of India</b><br><sub>Ministry of Tourism · IATO</sub></td>
+</tr>
+</table>
 
 <a href="https://wa.me/919711616316"><img src="https://img.shields.io/badge/WhatsApp_us-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp us"></a>&nbsp;
 <a href="tel:+919711616316"><img src="https://img.shields.io/badge/Call_+91_97116_16316-E8590C?style=for-the-badge&logo=phone&logoColor=white" alt="Call +91 97116 16316"></a>&nbsp;
 <a href="https://www.namasteindiatrip.com/"><img src="https://img.shields.io/badge/Visit_website-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit website"></a>
+
+**[🛕 Pilgrimage](#-pilgrimage-yatras) &nbsp;·&nbsp; [✈️ International](#️-international-tours) &nbsp;·&nbsp; [🏞️ India holidays](#️-india-holidays) &nbsp;·&nbsp; [🎒 By type](#-holidays-by-type) &nbsp;·&nbsp; [📞 Contact](#-talk-to-us)**
 
 <sub><a href="https://play.google.com/store/apps/details?id=global.tourism.namasteindiatrip">Android app</a> &nbsp;•&nbsp; <a href="https://www.instagram.com/namasteindiatrip_official/">Instagram</a> &nbsp;•&nbsp; <a href="https://www.facebook.com/NamasteIndiaTrips/">Facebook</a> &nbsp;•&nbsp; <a href="https://www.youtube.com/user/NamasteInidaTrip">YouTube</a> &nbsp;•&nbsp; <a href="https://x.com/NamasteIndiaHQ">X</a> &nbsp;•&nbsp; <a href="https://www.linkedin.com/company/namasteindiatrip">LinkedIn</a></sub>
 
@@ -40,17 +50,17 @@
 
 | Package | Duration | From |
 |---|:---:|:---:|
-| **[Sri Lanka Ramayana Tour](https://www.namasteindiatrip.com/package/sri-lanka-ramayana-tour)** | 8 Days / 7 Nights | ₹34,900 |
-| **[Sri Lanka Group Tour](https://www.namasteindiatrip.com/package/sri-lanka-group-tour-packages)** | 8 Days / 7 Nights | ₹15,200 |
-| **[Dubai & Abu Dhabi](https://www.namasteindiatrip.com/package/dubai-abu-dhabi-tour)** | 7 Days / 6 Nights | ₹54,000 |
-| **[Dubai Budget Tour](https://www.namasteindiatrip.com/package/cheap-dubai-tour)** | 5 Days / 4 Nights | ₹36,000 |
-| **[Best of Maldives](https://www.namasteindiatrip.com/package/best-of-maldives-tour)** | 5 Days / 4 Nights | ₹80,000 |
-| **[Nepal · Bhutan · Tibet](https://www.namasteindiatrip.com/package/nepal-bhutan-tibet-tour)** | 16 Days / 15 Nights | ₹2,76,160 |
-| **[Nepal Tour](https://www.namasteindiatrip.com/package/5-days-nepal-tour-package)** | 5 Days / 4 Nights | ₹18,000 |
-| **[Thailand: Krabi](https://www.namasteindiatrip.com/package/krabi-tour)** | 5 Days / 4 Nights | ₹14,200 |
-| **[Singapore · Thailand · Malaysia · Hong Kong](https://www.namasteindiatrip.com/package/singapore-thailand-malaysia-hong-kong-tour)** | 13 Days / 12 Nights | ₹1,06,500 |
+| **[🇱🇰 Sri Lanka Ramayana Tour](https://www.namasteindiatrip.com/package/sri-lanka-ramayana-tour)** | 8 Days / 7 Nights | ₹34,900 |
+| **[🇱🇰 Sri Lanka Group Tour](https://www.namasteindiatrip.com/package/sri-lanka-group-tour-packages)** | 8 Days / 7 Nights | ₹15,200 |
+| **[🇦🇪 Dubai & Abu Dhabi](https://www.namasteindiatrip.com/package/dubai-abu-dhabi-tour)** | 7 Days / 6 Nights | ₹54,000 |
+| **[🇦🇪 Dubai Budget Tour](https://www.namasteindiatrip.com/package/cheap-dubai-tour)** | 5 Days / 4 Nights | ₹36,000 |
+| **[🇲🇻 Best of Maldives](https://www.namasteindiatrip.com/package/best-of-maldives-tour)** | 5 Days / 4 Nights | ₹80,000 |
+| **[🇧🇹 Nepal · Bhutan · Tibet](https://www.namasteindiatrip.com/package/nepal-bhutan-tibet-tour)** | 16 Days / 15 Nights | ₹2,76,160 |
+| **[🇳🇵 Nepal Tour](https://www.namasteindiatrip.com/package/5-days-nepal-tour-package)** | 5 Days / 4 Nights | ₹18,000 |
+| **[🇹🇭 Thailand: Krabi](https://www.namasteindiatrip.com/package/krabi-tour)** | 5 Days / 4 Nights | ₹14,200 |
+| **[🇸🇬 Singapore · Thailand · Malaysia · Hong Kong](https://www.namasteindiatrip.com/package/singapore-thailand-malaysia-hong-kong-tour)** | 13 Days / 12 Nights | ₹1,06,500 |
 
-## 🏞️ India holidays
+## 🇮🇳 India holidays
 
 | Package | Duration | From |
 |---|:---:|:---:|
