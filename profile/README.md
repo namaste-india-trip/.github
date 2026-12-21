@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.namasteindiatrip.com/"><img src="https://github.com/namaste-india-trip.png" width="140" alt="Namaste India Trip logo"></a>
+<a href="https://www.namasteindiatrip.com/"><img src="https://github.com/namaste-india-trip.png" width="300" alt="Namaste India Trip logo"></a>
 
 # Namaste India Trip
 
