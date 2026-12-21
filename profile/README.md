@@ -40,17 +40,17 @@
 
 | Package | Duration | From |
 |---|:---:|:---:|
-| **[🇱🇰 Sri Lanka Ramayana Tour](https://www.namasteindiatrip.com/package/sri-lanka-ramayana-tour)** | 8 Days / 7 Nights | ₹34,900 |
-| **[🇱🇰 Sri Lanka Group Tour](https://www.namasteindiatrip.com/package/sri-lanka-group-tour-packages)** | 8 Days / 7 Nights | ₹15,200 |
-| **[🇦🇪 Dubai & Abu Dhabi](https://www.namasteindiatrip.com/package/dubai-abu-dhabi-tour)** | 7 Days / 6 Nights | ₹54,000 |
-| **[🇦🇪 Dubai Budget Tour](https://www.namasteindiatrip.com/package/cheap-dubai-tour)** | 5 Days / 4 Nights | ₹36,000 |
-| **[🇲🇻 Best of Maldives](https://www.namasteindiatrip.com/package/best-of-maldives-tour)** | 5 Days / 4 Nights | ₹80,000 |
-| **[🇧🇹 Nepal · Bhutan · Tibet](https://www.namasteindiatrip.com/package/nepal-bhutan-tibet-tour)** | 16 Days / 15 Nights | ₹2,76,160 |
-| **[🇳🇵 Nepal Tour](https://www.namasteindiatrip.com/package/5-days-nepal-tour-package)** | 5 Days / 4 Nights | ₹18,000 |
-| **[🇹🇭 Thailand: Krabi](https://www.namasteindiatrip.com/package/krabi-tour)** | 5 Days / 4 Nights | ₹14,200 |
-| **[🇸🇬 Singapore · Thailand · Malaysia · Hong Kong](https://www.namasteindiatrip.com/package/singapore-thailand-malaysia-hong-kong-tour)** | 13 Days / 12 Nights | ₹1,06,500 |
+| **[Sri Lanka Ramayana Tour](https://www.namasteindiatrip.com/package/sri-lanka-ramayana-tour)** | 8 Days / 7 Nights | ₹34,900 |
+| **[Sri Lanka Group Tour](https://www.namasteindiatrip.com/package/sri-lanka-group-tour-packages)** | 8 Days / 7 Nights | ₹15,200 |
+| **[Dubai & Abu Dhabi](https://www.namasteindiatrip.com/package/dubai-abu-dhabi-tour)** | 7 Days / 6 Nights | ₹54,000 |
+| **[Dubai Budget Tour](https://www.namasteindiatrip.com/package/cheap-dubai-tour)** | 5 Days / 4 Nights | ₹36,000 |
+| **[Best of Maldives](https://www.namasteindiatrip.com/package/best-of-maldives-tour)** | 5 Days / 4 Nights | ₹80,000 |
+| **[Nepal · Bhutan · Tibet](https://www.namasteindiatrip.com/package/nepal-bhutan-tibet-tour)** | 16 Days / 15 Nights | ₹2,76,160 |
+| **[Nepal Tour](https://www.namasteindiatrip.com/package/5-days-nepal-tour-package)** | 5 Days / 4 Nights | ₹18,000 |
+| **[Thailand: Krabi](https://www.namasteindiatrip.com/package/krabi-tour)** | 5 Days / 4 Nights | ₹14,200 |
+| **[Singapore · Thailand · Malaysia · Hong Kong](https://www.namasteindiatrip.com/package/singapore-thailand-malaysia-hong-kong-tour)** | 13 Days / 12 Nights | ₹1,06,500 |
 
-## 🇮🇳 India holidays
+## 🏞️ India holidays
 
 | Package | Duration | From |
 |---|:---:|:---:|
